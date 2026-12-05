@@ -57,7 +57,7 @@ export default function Home() {
       <section className="hero wrap" id="home">
         <div className="hero-copy">
           <div className="eyebrow"><span className="status" /> AI ENGINEER · CLOUD · DEVOPS</div>
-          <h1>Cloud systems<br />that scale<span>.</span><br />Built with purpose.</h1>
+          <h1>AI systems<br />that think<span>.</span><br />Built to scale.</h1>
           <p className="lede"><strong>Oluwatobi Solarin</strong> is an AI Engineer and Cloud/DevOps professional building practical AI-powered applications and reliable AWS infrastructure.</p>
           <div className="actions">
             <a className="button primary" href="#projects">View my projects <ArrowUpRight size={16} className="arrow" /></a>
@@ -81,7 +81,7 @@ export default function Home() {
         <div className="about-grid">
           <h2>Technology should work <span>quietly, reliably, and at scale.</span></h2>
           <div className="about-text">
-            <p>I’m an AI Engineer with three years of hands-on experience building and supporting cloud infrastructure, automating deployments, and developing backend-focused solutions. My toolkit includes LLM integration, RAG workflows, FastAPI, and REST APIs.</p>
+            <p>I’m an AI Engineer who builds <strong>Retrieval-Augmented Generation (RAG)</strong> pipelines and integrates <strong>LLMs</strong> into practical applications. I combine a strong Python/FastAPI backend with 3 years of cloud experience to deploy <strong>reliable, scalable AI solutions</strong>.</p>
             <p>My approach combines practical troubleshooting with a builder’s mindset: understand the problem, make the systems clearer, and create dependable AI-powered and cloud-native solutions.</p>
             <p>I bring strong communication, collaboration, logical thinking, problem-solving, attention to detail, adaptability, ownership, and a continuous-learning mindset. I hold a B.Sc. in Microbiology from the University of Ilorin (2011–2012).</p>
             <a className="text-link" href="/Oluwatobi-Solarin-CV.pdf" target="_blank" rel="noreferrer">View my CV <ArrowUpRight size={14} className="arrow" /></a>
